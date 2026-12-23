@@ -18,7 +18,7 @@ There is no customizable options, as I'm still trying to figure out how it works
 
 ## How to Play
 
-1. Go to the latest release on the Releases Page.
+1. Go to the [latest release on the Releases page](https://github.com/ZozoRatQueen/SolCestoManualAP/releases).
 2. Under Assets, click the `.apworld` and `.yaml` files to download them.
 3. Put the `.apworld` in your Archipelago install's `custom_worlds` folder.
 4. Put the `.yaml` in your Archipelago install's `Players` folder, and change the player name in the YAML.
