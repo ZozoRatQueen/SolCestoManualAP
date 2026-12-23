@@ -15,6 +15,8 @@ There is no customizable options, as I'm still trying to figure out how it works
 - The special room locations require you to interact with the room. It's especially notable for the shop and beggar, as those are the only ones that can be skipped.
 - The number of coins in the well locations determines the number of coins you need to put in the well at once.
 - Achieving a victory with a character will always send a gem.
+- The manual expects you to have a 100% save file (or almost), as you need access to all the characters, special rooms and other game mechanics, but do not need all upgrades in the constellations.
+- Your starting character is chosen at random, you will receive an item at the start to indicate who it is.
 
 ## How to Play
 
