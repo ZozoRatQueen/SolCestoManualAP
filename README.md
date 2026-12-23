@@ -31,7 +31,7 @@ There is no customizable options, as I'm still trying to figure out how it works
 
 **Checks:** Biome Clears (Per Character), Source, Stone Statue, Metal Statue, Blacksmith, Beggar, Well and Shop Buys.
 
-**Items:** Characters, Consumables (Strawberry Juice, Bubble, Sun Potion, etc.),Biomes, Flute, Songs Golden Bug and Gems.
+**Items:** Characters, Consumables (Strawberry Juice, Bubble, Sun Potion, etc.), Biomes, Flute, Songs Golden Bug and Gems.
 
 **Victory Conditon:** Win with 4 characters. (4 gems)
 
